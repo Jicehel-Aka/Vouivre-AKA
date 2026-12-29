@@ -1,0 +1,11 @@
+{
+ "CTRL_MOVE": "D-pad/stick: fly",
+ "CTRL_A": "A: fireballs",
+ "CTRL_B": "B: boost",
+ "CTRL_PAUSE": "MENU: pause",
+ "MENU_LEGEND": "A: Confirm   C: Cancel",
+ "MENU_VOLUME": "Volume",
+ "MENU_VOL_MUSIC": "Music",
+ "MENU_VOL_SFX": "SFX",
+ "MENU_GAME_SELECT": "Game options"
+}
